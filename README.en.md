@@ -73,8 +73,6 @@ Blue arrows is period- $1^-$ oscillation in animation.
 
 ## $b_2=103.2$ (period-3,5)
 
-[SciPy cross-validation](./experiments/scipy-floquet-validation/README.md) compares DOP853 with RK4 for the period-3 and period-5 orbits. It includes closure residuals, Floquet multipliers, convergence plots and instructions in Chinese.
-
 ### $\theta-t$ plot
 
 <img src="./images/Btwo103.20(period-3,5)/ThTBtwo103.20_RK4_4.png" height="300">

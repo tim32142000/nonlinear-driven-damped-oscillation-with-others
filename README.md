@@ -73,8 +73,6 @@ $\frac{d^2\theta}{dT^2}=-\gamma\frac{d\theta}{dT}-b_1\sin\theta+b_2\cos\theta\co
 
 ## $b_2=103.2$ （週期-3, 5共存）
 
-[SciPy 數值交叉驗證](./experiments/scipy-floquet-validation/README.md)以 DOP853 複核 RK4 的週期三與週期五軌道，附閉合殘差、Floquet 乘數、收斂圖與重現步驟。
-
 ### $\theta-t$ 圖
 
 <img src="./images/Btwo103.20(period-3,5)/ThTBtwo103.20_RK4_4.png" height="300">
