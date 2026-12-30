@@ -1,6 +1,8 @@
 # 磁針振盪的週期辨識實驗
 
-依據[移動平均研究筆記](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/663d9bce0a90570d43ab9277f8333a8c5aed9b3b)與[磁針模型](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/blob/663d9bce0a90570d43ab9277f8333a8c5aed9b3b/README.md)，比較同相位狀態的相鄰移動平均差及延遲差。
+後續實驗 · [Floquet 穩定性與暫態衰減](../floquet-stability/README.md)
+
+依據[移動平均研究筆記](../../moving-average-periodicity/01-以移動平均恆定性判斷非線性動力系統的週期態.md)與[磁針模型](../../README.md)，比較同相位狀態的相鄰移動平均差及延遲差。研究背景見[原始提交](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/663d9bce0a90570d43ab9277f8333a8c5aed9b3b)。
 
 **建議以最大延遲狀態差作為主要指標。** 如果用移動平均，將門檻設為 $\varepsilon/p$，就能對每個候選週期施加相同的狀態回歸要求。這次所有測試中，校正後的分類與延遲差逐點相同。固定 MA 門檻有時較早選到後來穩定的週期，有時也會先選到它的倍數。
 
@@ -22,7 +24,7 @@ $$
 
 兩列中較小候選週期的 $D_p$ 最小值分別為 4.636 和 7.301。週期 5 若只看角度，在 $10^{-6}$ 下會通過，加入角速度後就未通過。表中的 0 是本次浮點取樣完全重合。
 
-**約 3.3×10⁻⁶ 有兩種常見的取窗方式。** 主表只比兩端都在末 60 點內的配對。若讓當前端遍歷末 60 點，允許延遲端落在窗外，則 $D_5=3.29583\times10^{-6}$。兩者取兩位有效數字都符合原觀察。另將外力相位提前一個步長，模擬[既有 MATLAB 程式](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/blob/663d9bce0a90570d43ab9277f8333a8c5aed9b3b/compass_RK4/compass_RK4.m)首步使用 $m=1$ 的索引，得到窗內 $D_5=3.21899\times10^{-5}$。這是只改變相位的對照，其他運算沿用本實驗設定。
+**約 3.3×10⁻⁶ 有兩種常見的取窗方式。** 主表只比兩端都在末 60 點內的配對。若讓當前端遍歷末 60 點，允許延遲端落在窗外，則 $D_5=3.29583\times10^{-6}$。兩者取兩位有效數字都符合原觀察。另將外力相位提前一個步長，模擬[既有 MATLAB 程式](../../compass_RK4/compass_RK4.m)首步使用 $m=1$ 的索引，得到窗內 $D_5=3.21899\times10^{-5}$。這是只改變相位的對照，其他運算沿用本實驗設定。
 
 ## 2. 何時兩法等價
 

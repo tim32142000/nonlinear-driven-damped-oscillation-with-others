@@ -1,8 +1,10 @@
 # 磁針振盪的 Floquet 穩定性與暫態衰減
 
+後續實驗 · [SciPy 數值交叉驗證](../scipy-floquet-validation/README.md)
+
 **同樣過了 30 個外力週期，週期 3 的慢方向擾動只剩約 1.25%，週期 5 卻還有 94.98%。** 前者經過 10 次完整回歸，後者只經過 6 次，而且週期 5 每次還保留約 99.15% 的擾動。兩條軌道的數值結果都支持局部漸近穩定。
 
-本實驗延續[週期辨識實驗](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/tree/0cd64a709b3090ca2cce424a4e0d9a537d33cecb/experiments/period-detection)，採用[原程式](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/blob/0cd64a709b3090ca2cce424a4e0d9a537d33cecb/experiments/period-detection/period_detection.py)的參數、外力相位、未折返角度與歐氏範數。
+本實驗延續[週期辨識實驗](../period-detection/README.md)，採用[原程式](../period-detection/period_detection.py)的參數、外力相位、未折返角度與歐氏範數。原始版本見[週期辨識提交](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/0cd64a709b3090ca2cce424a4e0d9a537d33cecb)。
 
 | 軌道 | 主乘數 $\mu_s$ | 小乘數 $\mu_f$ | 等效每外力週期倍率 | 衰減至 $1/e$ 的外力週期數 |
 |---|---:|---:|---:|---:|

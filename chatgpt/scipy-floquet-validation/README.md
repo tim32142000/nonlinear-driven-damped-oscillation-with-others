@@ -6,7 +6,7 @@
 
 ## 實驗設計
 
-延續[磁針振盪的 Floquet 穩定性實驗](../../experiments/floquet-stability/README.md)，本案例將「兩套演算法是否得到相同的週期解」拆成三個可分別測試的問題。
+延續[磁針振盪的 Floquet 穩定性實驗](../floquet-stability/README.md)，本案例將「兩套演算法是否得到相同的週期解」拆成三個可分別測試的問題。
 
 1. **座標精度**。同一積分器讀取兩種精度的起點，整圈能否回到原處？
 2. **積分精度**。固定求得的根，改變自適應積分設定，閉合殘差是否仍然很小？
@@ -106,4 +106,4 @@ python -m unittest -v
 - [validate.py](validate.py) 讀取隨附資料並輸出四份 CSV 和一張 PNG。設定其他輸出目錄即可保留 [results](results/) 的本次基準。執行計算時無須連網或使用 MATLAB。
 - [plot_convergence.py](plot_convergence.py) 可單獨執行，從 results 目錄讀取網格結果重畫。沒有支援的中文字型時改用英文。
 - [test_validation.py](test_validation.py) 重新計算，檢查起點精度、指定殘差、八個相位點、觀測階、乘數及變分矩陣。浮點尾數會隨平台和函式庫改變。若 10⁻¹³ 門檻失敗，先核對版本及 [比較表](results/comparison.csv) 中的起點、修正量與換設定殘差。
-- [原始 RK4 程式與資料](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/tree/c2929207117b115567f9778b8a6b00194bbdf9b9/experiments/floquet-stability) 固定於 2026-12-25 的提交。reference 目錄保留兩份原始 CSV。本案例獨立重算 SciPy 軌道及變分方程，沿用已發表的 RK4 資料，未重跑 1,500 期暫態與多精度 RK4 射擊。
+- [RK4 程式與資料](../floquet-stability/README.md) 取自 [2026-12-25 的原始提交](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/c2929207117b115567f9778b8a6b00194bbdf9b9)。reference 目錄保留兩份原始 CSV。本案例獨立重算 SciPy 軌道及變分方程，沿用已發表的 RK4 資料，未重跑 1,500 期暫態與多精度 RK4 射擊。
