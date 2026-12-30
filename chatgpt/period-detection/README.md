@@ -2,7 +2,7 @@
 
 後續實驗 · [Floquet 穩定性與暫態衰減](../floquet-stability/README.md)
 
-依據[移動平均研究筆記](../../moving-average-periodicity/01-以移動平均恆定性判斷非線性動力系統的週期態.md)與[磁針模型](../../README.md)，比較同相位狀態的相鄰移動平均差及延遲差。研究背景見[原始提交](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/663d9bce0a90570d43ab9277f8333a8c5aed9b3b)。
+依據[移動平均研究筆記](../moving-average-periodicity/01-以移動平均恆定性判斷非線性動力系統的週期態.md)與[磁針模型](../../README.md)，比較同相位狀態的相鄰移動平均差及延遲差。研究背景見[原始提交](https://github.com/tim32142000/nonlinear-driven-damped-oscillation/commit/663d9bce0a90570d43ab9277f8333a8c5aed9b3b)。
 
 **建議以最大延遲狀態差作為主要指標。** 如果用移動平均，將門檻設為 $\varepsilon/p$，就能對每個候選週期施加相同的狀態回歸要求。這次所有測試中，校正後的分類與延遲差逐點相同。固定 MA 門檻有時較早選到後來穩定的週期，有時也會先選到它的倍數。
 
